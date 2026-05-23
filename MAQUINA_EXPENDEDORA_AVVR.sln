@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.37301.10 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MAQUINA_EXPENDEDORA_AVVR", "MAQUINA_EXPENDEDORA_AVVR.csproj", "{37CAF596-B20D-44BB-9B80-BF8299517161}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{37CAF596-B20D-44BB-9B80-BF8299517161}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{37CAF596-B20D-44BB-9B80-BF8299517161}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{37CAF596-B20D-44BB-9B80-BF8299517161}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{37CAF596-B20D-44BB-9B80-BF8299517161}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8E7566D4-D843-4BD1-9AA0-B7B56B1947AB}
+	EndGlobalSection
+EndGlobal
